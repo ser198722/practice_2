@@ -7,4 +7,4 @@
 - HTML5
 
 ## Ссылка на проект
-[Публичная страница на GitHub Pages]()
+[Публичная страница на GitHub Pages](https://ser198722.github.io/practice_2/)
